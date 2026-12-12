@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:07:38.455424+00:00",
+  "updatedAt": "2026-12-12T03:18:05.789953+00:00",
   "stocks": [
     {
       "name": "삼성전자",
@@ -15,108 +15,108 @@
       "symbol": "AAPL",
       "market": "미국",
       "currency": "USD",
-      "price": 341.43,
-      "prev": 354.05,
-      "percent": -3.5644682954384943
+      "price": 338.65,
+      "prev": 352.27,
+      "percent": -3.86635251369688
     },
     {
       "name": "브로드컴",
       "symbol": "AVGO",
       "market": "미국",
       "currency": "USD",
-      "price": 322.66,
-      "prev": 312.04,
-      "percent": 3.403409819253933
+      "price": 350.8,
+      "prev": 316.37,
+      "percent": 10.882827069570444
     },
     {
       "name": "애브비",
       "symbol": "ABBV",
       "market": "미국",
       "currency": "USD",
-      "price": 293.04,
-      "prev": 290.91,
-      "percent": 0.7321852119212213
+      "price": 290.78,
+      "prev": 291.54,
+      "percent": -0.26068464018661475
     },
     {
       "name": "아마존",
       "symbol": "AMZN",
       "market": "미국",
       "currency": "USD",
-      "price": 249.89,
-      "prev": 259.43,
-      "percent": -3.6772925259222267
+      "price": 252.39,
+      "prev": 257.55,
+      "percent": -2.0034944670937804
     },
     {
       "name": "버크셔 해서웨이 B",
       "symbol": "BRK-B",
       "market": "미국",
       "currency": "USD",
-      "price": 563.55,
-      "prev": 577.37,
-      "percent": -2.3936124149159244
+      "price": 560.72,
+      "prev": 571.49,
+      "percent": -1.8845474111532923
     },
     {
       "name": "알파벳 C",
       "symbol": "GOOG",
       "market": "미국",
       "currency": "USD",
-      "price": 268.34,
-      "prev": 280.06,
-      "percent": -4.184817539098773
+      "price": 264.8,
+      "prev": 278.59,
+      "percent": -4.949926415162054
     },
     {
       "name": "알파벳 A",
       "symbol": "GOOGL",
       "market": "미국",
       "currency": "USD",
-      "price": 271.98,
-      "prev": 284.55,
-      "percent": -4.41750131787032
+      "price": 268.85,
+      "prev": 282.54,
+      "percent": -4.845331634458838
     },
     {
       "name": "일라이 릴리",
       "symbol": "LLY",
       "market": "미국",
       "currency": "USD",
-      "price": 1369.98,
-      "prev": 1424.1,
-      "percent": -3.8002949231093264
+      "price": 1374.86,
+      "prev": 1407.69,
+      "percent": -2.332189615611402
     },
     {
       "name": "마이크로소프트",
       "symbol": "MSFT",
       "market": "미국",
       "currency": "USD",
-      "price": 441.6,
-      "prev": 476.88,
-      "percent": -7.398087569199796
+      "price": 439.91,
+      "prev": 457.89,
+      "percent": -3.926707287776532
     },
     {
       "name": "넷플릭스",
       "symbol": "NFLX",
       "market": "미국",
       "currency": "USD",
-      "price": 59.99,
-      "prev": 59.46,
-      "percent": 0.8913555331315104
+      "price": 61.89,
+      "prev": 59.94,
+      "percent": 3.253253253253252
     },
     {
       "name": "TSMC ADR",
       "symbol": "TSM",
       "market": "미국",
       "currency": "USD",
-      "price": 324.26,
-      "prev": 337.64,
-      "percent": -3.9628006160407514
+      "price": 330.97,
+      "prev": 341.43,
+      "percent": -3.0635855080104246
     },
     {
       "name": "엔비디아",
       "symbol": "NVDA",
       "market": "미국",
       "currency": "USD",
-      "price": 125.57,
-      "prev": 129.86,
-      "percent": -3.3035576774988584
+      "price": 127.53,
+      "prev": 132.82,
+      "percent": -3.9828339105556387
     }
   ]
 }
